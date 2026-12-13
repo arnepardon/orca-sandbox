@@ -17,4 +17,5 @@ npm test
 ```js
 import { add } from "./src/calc.js";
 add(1, 2); // 3
+subtract(5, 3); // 2
 ```
