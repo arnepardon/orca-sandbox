@@ -11,3 +11,10 @@ npm test
 - `add(a, b)`: sum
 - `subtract(a, b)`: difference
 - `divide(a, b)`: quotient
+
+## Usage
+
+```js
+import { add } from "./src/calc.js";
+add(1, 2); // 3
+```
