@@ -22,4 +22,4 @@ subtract(5, 3); // 2
 
 ## Contributing
 
-Open a PR; CI must pass.
+Open a PR; CI must pass. Keep it small.
