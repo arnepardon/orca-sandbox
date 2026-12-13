@@ -1,7 +1,13 @@
 # orca-sandbox
 
-A throwaway repo for testing Orca's GitHub features: issues, pull requests, checks, reviews and projects. Nothing here is real.
+A throwaway repo (sandbox) for testing Orca's GitHub features: issues, pull requests, checks, reviews and projects. Nothing here is real.
 
 ```
 npm test
 ```
+
+## API
+
+- `add(a, b)`: sum
+- `subtract(a, b)`: difference
+- `divide(a, b)`: quotient
